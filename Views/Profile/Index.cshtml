@@ -1,0 +1,27 @@
+﻿@using ECLIP.ViewModels
+@model ProfileVM
+
+<h2>My Profile</h2>
+
+<div class="card p-4">
+
+    <p><strong>Full Name:</strong> @Model.FullName</p>
+
+    <p><strong>Phone:</strong> @Model.PhoneNumber</p>
+
+    <p><strong>Address:</strong> @Model.Address</p>
+
+    <p>
+        <strong>Date Of Birth:</strong>
+        @(Model.DateOfBirth?.ToString("yyyy-MM-dd") ?? "Not provided")
+    </p>
+
+    <a asp-action="Edit" class="btn btn-primary">
+        Edit
+    </a>
+
+    <a asp-action="Delete" class="btn btn-danger">
+        Delete
+    </a>
+
+</div>

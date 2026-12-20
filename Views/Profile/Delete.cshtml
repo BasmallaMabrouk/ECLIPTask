@@ -1,0 +1,30 @@
+﻿@using ECLIP.ViewModels
+@model ProfileVM
+
+<h2>Delete Profile</h2>
+
+<div class="alert alert-danger">
+    Are you sure you want to delete your profile?
+</div>
+
+<div class="card p-3 mb-3">
+
+    <p><strong>Name:</strong> @Model.FullName</p>
+
+    <p><strong>Phone:</strong> @Model.PhoneNumber</p>
+
+    <p><strong>Address:</strong> @Model.Address</p>
+
+</div>
+
+<form asp-action="Delete" method="post">
+
+    <button type="submit" class="btn btn-danger">
+        Confirm Delete
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>
